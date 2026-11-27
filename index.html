@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>嗜酸性球增多合併酪胺酸激酶基因融合腫瘤 (MLN-TK) — NCCN v2.2026 臨床速查手冊</title>
+  <style>
+    :root {
+      --bg: #fdf5f8;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #ebd4de;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --primary: #9d174d;
+      --primary-light: #fce7f3;
+      --accent: #0284c7;
+      --danger-bg: #fef2f2;
+      --danger-border: #ef4444;
+      --danger-text: #991b1b;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+      --warn-text: #92400e;
+      --ok-bg: #f0fdf4;
+      --ok-border: #22c55e;
+      --ok-text: #166534;
+      --info-bg: #eff6ff;
+      --info-border: #3b82f6;
+      --info-text: #1e40af;
+      --purple-bg: #f5f3ff;
+      --purple-border: #8b5cf6;
+      --purple-text: #5b21b6;
+      --badge-bg: #e2e8f0;
+      --badge-text: #334155;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      --radius: 12px;
+      --sidebar-w: 295px;
+      --topbar-h: 64px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --border: #293548;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --primary: #f472b6;
+      --primary-light: #500724;
+      --accent: #38bdf8;
+      --danger-bg: #2c1215;
+      --danger-border: #f87171;
+      --danger-text: #fca5a5;
+      --warn-bg: #2b200a;
+      --warn-border: #fbbf24;
+      --warn-text: #fde68a;
+      --ok-bg: #0b2619;
+      --ok-border: #4ade80;
+      --ok-text: #86efac;
+      --info-bg: #0f213d;
+      --info-border: #60a5fa;
+      --info-text: #93c5fd;
+      --purple-bg: #211638;
+      --purple-border: #a78bfa;
+      --purple-text: #ddd6fe;
+      --badge-bg: #1e293b;
+      --badge-text: #cbd5e1;
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+
+    /* Topbar */
+    .topbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--topbar-h);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 18px;
+      z-index: 100;
+      box-shadow: var(--shadow);
+    }
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+    .brand .ver {
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .portal-link {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all .15s;
+      font-weight: 500;
+    }
+    .portal-link:hover {
+      color: var(--primary);
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+    .who-top-link {
+      font-size: 12.5px;
+      color: var(--primary);
+      text-decoration: none;
+      border: 1px solid var(--primary);
+      background: var(--primary-light);
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all .15s;
+      font-weight: 600;
+    }
+    .who-top-link:hover { opacity: 0.88; }
+    .search-wrap {
+      flex: 1;
+      max-width: 380px;
+      margin-left: auto;
+      position: relative;
+    }
+    .search-input {
+      width: 100%;
+      padding: 8px 34px 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: none;
+      font-size: 15px;
+    }
+    .search-count {
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .theme-btn {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-size: 13px;
+      white-space: nowrap;
+      transition: all .15s;
+    }
+    .theme-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: var(--topbar-h);
+      left: 0;
+      bottom: 0;
+      width: var(--sidebar-w);
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      overflow-y: auto;
+      padding: 14px 12px 36px;
+      z-index: 90;
+      transition: transform .25s ease;
+    }
+    .sidebar-home-btn {
+      display: none;
+      width: 100%;
+      text-align: center;
+      margin-bottom: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 13.5px;
+      text-decoration: none;
+      border: 1px solid var(--primary);
+    }
+    .nav-group-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin: 14px 10px 6px;
+    }
+    .nav-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13.5px;
+      margin-bottom: 2px;
+      transition: background .15s, color .15s;
+    }
+    .nav-link:hover, .nav-link.active {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .nav-code {
+      font-size: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 1px 6px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    /* Main */
+    .main {
+      margin-left: var(--sidebar-w);
+      margin-top: var(--topbar-h);
+      padding: 26px 30px 80px;
+      max-width: 1180px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #500724 0%, #9d174d 52%, #be185d 100%);
+      color: #ffffff;
+      padding: 26px 28px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 23px; line-height: 1.35; }
+    .hero p { margin: 0; opacity: 0.94; font-size: 14px; }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .hero-pill {
+      background: rgba(255,255,255,0.18);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .hero-pill.link-pill {
+      background: rgba(255,255,255,0.28);
+      border: 1px solid rgba(255,255,255,0.45);
+      font-weight: 600;
+    }
+    .hero-pill.link-pill:hover {
+      background: rgba(255,255,255,0.38);
+    }
+
+    /* Quick Jump Chips */
+    .quick-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all .15s;
+    }
+    .chip:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    /* WHO 5th inline link pill */
+    .who-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-light);
+      border: 1px solid var(--primary);
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: all .15s;
+      white-space: nowrap;
+    }
+    .who-pill:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    [data-theme="dark"] .who-pill:hover { color: #0b1120; }
+
+    /* Sections */
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: calc(var(--topbar-h) + 16px);
+    }
+    .sec-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+    .sec-header h2 {
+      margin: 0;
+      font-size: 20px;
+      color: var(--primary);
+    }
+    .sec-tags { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .code-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    h3 {
+      font-size: 16px;
+      margin: 20px 0 10px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    h4 {
+      font-size: 14.5px;
+      margin: 14px 0 6px;
+      color: var(--primary);
+    }
+    p { margin: 8px 0; }
+    ul, ol { margin: 6px 0 12px; padding-left: 22px; }
+    li { margin-bottom: 5px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    /* Callouts */
+    .callout {
+      border-left: 4px solid var(--info-border);
+      background: var(--info-bg);
+      color: var(--info-text);
+      padding: 12px 15px;
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    .callout.danger {
+      border-color: var(--danger-border);
+      background: var(--danger-bg);
+      color: var(--danger-text);
+    }
+    .callout.warn {
+      border-color: var(--warn-border);
+      background: var(--warn-bg);
+      color: var(--warn-text);
+    }
+    .callout.ok {
+      border-color: var(--ok-border);
+      background: var(--ok-bg);
+      color: var(--ok-text);
+    }
+    .callout.purple {
+      border-color: var(--purple-border);
+      background: var(--purple-bg);
+      color: var(--purple-text);
+    }
+    .callout strong { font-weight: 700; }
+    .callout a { color: inherit; font-weight: 700; text-decoration: underline; }
+
+    /* Badges */
+    .badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      vertical-align: middle;
+      margin-left: 4px;
+    }
+    .b-cat1 { background: #dcfce7; color: #166534; }
+    .b-cat2b { background: #fef3c7; color: #92400e; }
+    .b-pref { background: #dbeafe; color: #1e40af; }
+    .b-new { background: #f3e8ff; color: #6b21a8; }
+    .b-warn { background: #fee2e2; color: #991b1b; }
+    [data-theme="dark"] .b-cat1 { background: #14532d; color: #86efac; }
+    [data-theme="dark"] .b-cat2b { background: #78350f; color: #fde68a; }
+    [data-theme="dark"] .b-pref { background: #1e3a8a; color: #93c5fd; }
+    [data-theme="dark"] .b-new { background: #4c1d95; color: #ddd6fe; }
+    [data-theme="dark"] .b-warn { background: #7f1d1d; color: #fca5a5; }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 12px 0;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 12px 0;
+    }
+    .box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .box h4 { margin-top: 0; }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      padding: 9px 11px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--surface-alt); }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+    }
+    .tab-btn {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+    [data-theme="dark"] .tab-btn.active { color: #0b1120; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Flow steps */
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .flow-step {
+      flex: 1 1 200px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+    .flow-step .step-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    /* Interactive Decision Helper */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 12px 0 14px;
+    }
+    .calc-field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+    .calc-field select {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13.5px;
+    }
+
+    /* WHO Cards Grid */
+    .who-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin: 12px 0;
+    }
+    .who-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: var(--text);
+      transition: all .15s;
+    }
+    .who-card:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      transform: translateY(-1px);
+    }
+    .who-card .wc-title { font-weight: 700; font-size: 14px; color: var(--primary); }
+    .who-card .wc-sub { font-size: 12.5px; color: var(--text-muted); }
+
+    mark.hl {
+      background: #fde047;
+      color: #0f172a;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    /* Back to top */
+    #topBtn {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 10px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+      box-shadow: var(--shadow);
+      z-index: 95;
+    }
+    [data-theme="dark"] #topBtn { color: #0b1120; }
+
+    .footer-note {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 1060px) {
+      .who-top-link { display: none; }
+    }
+    @media (max-width: 960px) {
+      .menu-btn { display: inline-block; }
+      .portal-link { display: none; }
+      .sidebar-home-btn { display: block; }
+      .sidebar {
+        transform: translateX(-100%);
+        box-shadow: var(--shadow);
+      }
+      .sidebar.open { transform: translateX(0); }
+      .main {
+        margin-left: 0;
+        padding: 20px 16px 70px;
+      }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="開啟目錄">☰</button>
+    <div class="brand">
+      <span>🧬 MLN-TK 嗜酸性球腫瘤速查</span>
+      <span class="ver">NCCN v2.2026</span>
+    </div>
+    <a class="portal-link" href="https://lichiahans.github.io/hematology-portal/" title="回到血液科臨床資源入口網首頁">🏠 回到首頁</a>
+    <a class="who-top-link" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-mlneo" target="_blank" rel="noopener" title="開啟 WHO 第 5 版 Ch.2 MLN-TK 分類">🌳 WHO 5th MLN-TK</a>
+    <div class="search-wrap">
+      <input type="text" id="searchInput" class="search-input" placeholder="全文搜尋：PDGFRA、CHIC2、Imatinib、Pemigatinib、FGFR1、Ruxolitinib..." aria-label="搜尋指引內容" />
+      <button class="search-clear" id="searchClear" aria-label="清除搜尋">✕</button>
+    </div>
+    <span class="search-count" id="searchCount"></span>
+    <button class="theme-btn" id="themeBtn" title="切換淺色／深色模式">🌙 深色</button>
+  </header>
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar" id="sidebar" aria-label="章節快速導覽">
+    <a class="sidebar-home-btn" href="https://lichiahans.github.io/hematology-portal/">🏠 回到首頁（血液科入口網）</a>
+    <a class="sidebar-home-btn" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-mlneo" target="_blank" rel="noopener">🌳 WHO 5th MLN-TK 分類 ↗</a>
+
+    <div class="nav-group-title">更新與疾病總覽</div>
+    <a class="nav-link" href="#updates"><span>🆕 v1–v2.2026 更新重點</span><span class="nav-code">UPDATES</span></a>
+    <a class="nav-link" href="#overview"><span>🧭 總覽、六大融合與 HE/HES</span><span class="nav-code">INTRO</span></a>
+
+    <div class="nav-group-title">診斷評估與分子檢測</div>
+    <a class="nav-link" href="#initial-eval"><span>🚦 初始評估、警訊與鑑別</span><span class="nav-code">MLNE-1/A</span></a>
+    <a class="nav-link" href="#workup"><span>🩺 完整檢查與標的器官評估</span><span class="nav-code">MLNE-2</span></a>
+    <a class="nav-link" href="#algorithm"><span>🔬 融合檢測流程與互動工具</span><span class="nav-code">MLNE-3/4</span></a>
+    <a class="nav-link" href="#molecular"><span>🧬 細胞遺傳、FISH 與伴侶表</span><span class="nav-code">MLNE-B</span></a>
+    <a class="nav-link" href="#ngs"><span>🧪 NGS 在診斷中的角色</span><span class="nav-code">MLNE-C</span></a>
+
+    <div class="nav-group-title">各基因重排治療與療效</div>
+    <a class="nav-link" href="#treatment"><span>💊 六大基因重排治療方案</span><span class="nav-code">MLNE-5~9</span></a>
+    <a class="nav-link" href="#tki-summary"><span>📊 TKI 選擇、抗藥與移植總表</span><span class="nav-code">MS-12~15</span></a>
+    <a class="nav-link" href="#response"><span>📈 療效標準與長期追蹤</span><span class="nav-code">MLNE-D</span></a>
+    <a class="nav-link" href="#who-appendix"><span>🌳 WHO 5th 對照與縮寫表</span><span class="nav-code">WHO5/ABBR</span></a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main" id="contentRoot">
+    <!-- Hero -->
+    <div class="hero">
+      <h1>嗜酸性球增多合併酪胺酸激酶基因融合之骨髓／淋巴腫瘤 (MLN-TK)</h1>
+      <p>依據 NCCN Clinical Practice Guidelines in Oncology: Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions (Version 2.2026 — August 5, 2026) 完整繁體中文整理與翻譯，涵蓋 PDGFRA、PDGFRB、FGFR1、JAK2、ABL1、FLT3 六大基因重排之診斷、分期、分子檢測與標靶／移植治療。</p>
+      <div class="hero-meta">
+        <span class="hero-pill">📅 NCCN v2.2026 (2026/08/05)</span>
+        <span class="hero-pill">🔬 互動式核型／標靶決策小工具</span>
+        <span class="hero-pill">💊 6 大基因重排分頁速查</span>
+        <span class="hero-pill">⌨️ 按 / 快速全文檢索</span>
+        <a class="hero-pill link-pill" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-mlneo" target="_blank" rel="noopener">🌳 對應 WHO 5th Ch.2 MLN-TK ↗</a>
+      </div>
+    </div>
+
+    <!-- Quick Jump Chips -->
+    <div class="quick-bar">
+      <a class="chip" href="#updates">🆕 v2.2026 更新</a>
+      <a class="chip" href="#overview">🧭 6 大基因特徵 &amp; HE/HES</a>
+      <a class="chip" href="#initial-eval">🚦 初始評估與次發性原因</a>
+      <a class="chip" href="#workup">🩺 標的器官檢查</a>
+      <a class="chip" href="#algorithm">🔬 檢測決策工具 &amp; 分期</a>
+      <a class="chip" href="#molecular">🧬 FISH/伴侶基因表</a>
+      <a class="chip" href="#ngs">🧪 NGS 角色</a>
+      <a class="chip" href="#treatment" data-jump-tab="tab-pdgfra">💊 PDGFRA</a>
+      <a class="chip" href="#treatment" data-jump-tab="tab-pdgfrb">💊 PDGFRB</a>
+      <a class="chip" href="#treatment" data-jump-tab="tab-fgfr1">💊 FGFR1 (Pemigatinib)</a>
+      <a class="chip" href="#treatment" data-jump-tab="tab-jak2">💊 JAK2</a>
+      <a class="chip" href="#treatment" data-jump-tab="tab-abl1flt3">💊 ABL1 / FLT3</a>
+      <a class="chip" href="#who-appendix">🌳 WHO 5th 直連</a>
+    </div>
+
+    <!-- 1. UPDATES -->
+    <section class="card" id="updates">
+      <div class="sec-header">
+        <h2>🆕 NCCN v1.2026 – v2.2026 指引更新重點</h2>
+        <div class="sec-tags">
+          <span class="code-tag">UPDATES</span>
+          <span class="badge b-new">2026/08/05</span>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="box">
+          <h4>Version 2.2026 更新（2026/08/05）</h4>
+          <ul>
+            <li><strong>Discussion (MS-1)</strong>：完整更新討論章節內容，以反映最新治療流程、FIGHT-203 試驗結果與 JAK 抑制劑修訂。</li>
+          </ul>
+          <h4>Version 1.2026 重點更新（自 v2.2025 修訂）</h4>
+          <ul>
+            <li><strong>PDGFRA 標題擴增 (MLNE/INTRO-1, MLNE-3, MLNE-5)</strong>：全面修訂為「<code>FIP1L1::PDGFRA</code> <strong>或其他 PDGFRA 重排</strong>」，明確納入罕見伴侶基因融合。</li>
+            <li><strong>IHC 染色新增 CD2 (MLNE-1, MLNE-2)</strong>：骨髓與腸胃道黏膜免疫組織化學染色 (IHC) 同步加入 <strong>CD2</strong>（完整為 tryptase / CD117 / CD25 / CD30 / CD2）。</li>
+            <li><strong>心理困擾評估 (MLNE-1)</strong>：新增「評估心理困擾 (Assess for distress)」，參照 NCCN Distress Management (DIS-A)，涵蓋社會健康決定因子。</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h4>藥物與實證修訂（v1.2026）</h4>
+          <ul>
+            <li><strong>JAK2 重排用藥擴充 (MLNE-8)</strong>：慢性期與芽球期抗 JAK2 TKI 修訂為「<strong>Ruxolitinib，或考慮其他 JAK 抑制劑（Fedratinib、Momelotinib 或 Pacritinib）</strong>」。新增註腳 bb：若無法取得或不耐受 Ruxolitinib，可依仿單考慮其他 JAK 抑制劑。</li>
+            <li><strong>FGFR1 重排新增關鍵文獻 (MLNE-7)</strong>：Pemigatinib 註腳新增 <strong>FIGHT-203</strong> 發表於 <em>NEJM Evid</em> 2025;4:EVIDoa2500017（Verstovsek S, et al.）。</li>
+            <li><strong>PDGFRB 抗藥性處理 (MLNE-6)</strong>：若檢出抗藥性突變，修訂為「<strong>考慮具潛在活性的 TKI</strong> 或轉介臨床試驗」。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>證據等級提示：</strong>除非另有標示，本指引中所有建議皆為 <strong>NCCN Category 2A</strong>（基於較低層級證據，但專家共識 ≥85% 一致認為適當）；所有列舉治療選項皆被視為適當。
+      </div>
+    </section>
+
+    <!-- 2. OVERVIEW & WHO 5th / HE / HES -->
+    <section class="card" id="overview">
+      <div class="sec-header">
+        <h2>🧭 疾病總覽、六大融合基因特徵與 HE / HES 分類</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE/INTRO-1~2</span>
+          <span class="code-tag">MS-2~5, MS-16~17</span>
+          <a class="who-pill" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-mlneo" target="_blank" rel="noopener">🌳 WHO 5th MLN-TK ↗</a>
+        </div>
+      </div>
+
+      <p>伴隨酪胺酸激酶 (TK) 基因融合（<code>PDGFRA</code>、<code>PDGFRB</code>、<code>FGFR1</code>、<code>JAK2</code>、<code>ABL1</code>、<code>FLT3</code>）之株系性嗜酸性球增多，臨床表現高度多樣，涵蓋 Ph 陰性 MPN、MDS/MPN、AML、B/T 細胞淋巴瘤、ALL 或混合表型急性白血病 (MPAL)。在 <strong>2022 WHO 第 5 版</strong>與 <strong>ICC 2022</strong> 中，此類別正式命名為「<strong>嗜酸性球增多合併酪胺酸激酶基因融合之骨髓／淋巴腫瘤 (MLN-TK)</strong>」；WHO 第 5 版另納入其他罕見定義性融合：<code>ETV6::FGFR2</code>、<code>ETV6::LYN</code>、<code>ETV6::NTRK3</code>、<code>RANBP2::ALK</code>、<code>BCR::RET</code> 與 <code>FGFR1OP::RET</code>。</p>
+
+      <div class="callout warn">
+        <strong>臨床警覺（何時高度懷疑 MLN-TK）：</strong>
+        <ul>
+          <li>持續性嗜酸性球增多（<strong>≥1.5 × 10⁹/L</strong>）或標的器官組織嗜酸性球增多（任何計數），伴隨特徵性基因斷裂點（注意部分於標準核型不可見，如 <code>FIP1L1::PDGFRA</code>、<code>ETV6::ABL1</code>）。</li>
+          <li>出現脾腫大、貧血、血小板減少、幼紅幼粒血象 (leukoerythroblastosis)、周邊發育不良細胞、<strong>血清 tryptase 升高</strong>及骨髓異常肥大細胞增生。</li>
+          <li>疑似全身性肥大細胞增多症 (SM) 伴嗜酸性球增多，但骨髓呈現<strong>間質性鬆散分布</strong>（非密集團塊）之非典型肥大細胞（典型提示 <code>FIP1L1::PDGFRA</code>）。</li>
+          <li>CMML 合併嗜酸性球增多（典型提示 <code>PDGFRB</code> 重排）。</li>
+          <li>AML、ALL 或 B/T 細胞淋巴瘤接受高強度治療後仍<strong>持續嗜酸性球增多</strong>。</li>
+        </ul>
+      </div>
+
+      <h3>一、六大酪胺酸激酶基因融合臨床特徵比較</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>基因重排</th>
+              <th>代表融合 / 染色體</th>
+              <th>性別偏好與嗜酸性球</th>
+              <th>典型臨床表現與骨髓／病理特徵</th>
+              <th>臨床病程與治療預後</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>PDGFRA</strong></td>
+              <td><code>FIP1L1::PDGFRA</code><br>4q12 微小缺失 (<code>CHIC2</code> del)<br><small>其他罕見伴侶亦有效</small></td>
+              <td><strong>極強烈男性好發</strong><br>通常（但非必然）有周邊嗜酸性球增多</td>
+              <td>最常見 <strong>CEL</strong>；亦見芽球期 MPN、AML、罕見 T-ALL 或骨髓肉瘤。常見<strong>血清 tryptase 升高與脾腫大</strong>。骨髓細胞過多、嗜酸性球前驅物增加（通常無發育不良），可見<strong>鬆散間質分布 CD25+ 紡錘狀肥大細胞</strong>（通常<strong>無</strong>密集團塊且 <code>KIT D816V</code> 陰性）。</td>
+              <td>對 <strong>Imatinib (100 mg/day)</strong> 反應極佳且持久；高心內膜心肌纖維化/血栓風險。</td>
+            </tr>
+            <tr>
+              <td><strong>PDGFRB</strong></td>
+              <td><code>ETV6::PDGFRB</code><br>t(5;12)(q31~33;p13)<br><small>&gt;30–40 種伴侶基因</small></td>
+              <td><strong>強烈男性好發</strong><br>嗜酸性球<strong>不一定存在</strong></td>
+              <td>典型似 <strong>CMML</strong>、aCML、MDS/MPN-U、MPN、JMML，或累及骨髓／髓外病灶 (EMD) 之骨髓、淋巴或混合表型芽球期。</td>
+              <td>對 <strong>Imatinib (400→100 mg/day)</strong> 反應極佳且持久。</td>
+            </tr>
+            <tr>
+              <td><strong>FGFR1</strong></td>
+              <td><code>ZMYM2::FGFR1</code> (~50%)<br>t(8;13)(p11;q12)<br><small>另 CNTRL、FGFR1OP、BCR 等</small></td>
+              <td><strong>中度男性好發</strong><br>嗜酸性球<strong>不一定存在</strong></td>
+              <td>MPN 伴嗜酸性球增多、AML、B/T 細胞淋巴瘤或 ALL、MPAL 及/或 EMD。<code>t(8;13)/ZMYM2::FGFR1</code> 與高比例 <strong>T-ALL/T-LBL</strong> 高度相關；高達 83% 合併 <code>RUNX1</code> 突變。</td>
+              <td><strong>高度侵襲性</strong>，慢性期快速進展至芽球期。<strong>Pemigatinib</strong> 為首選標靶，<strong>allo-HCT</strong> 為唯一潛在治癒選項。</td>
+            </tr>
+            <tr>
+              <td><strong>JAK2</strong></td>
+              <td><code>PCM1::JAK2</code><br>t(8;9)(p22;p24)<br><small>另 ETV6::JAK2、BCR::JAK2</small></td>
+              <td><strong>強烈男性好發</strong><br><code>BCR/ETV6::JAK2</code> 嗜酸性球變異較大</td>
+              <td>典型為慢性骨髓腫瘤伴嗜酸性球增多（MPN 或 MDS/MPN）；亦見 ALL 或 de novo AML。</td>
+              <td><strong>侵襲性病程</strong>，易快速進展。Ruxolitinib 或其他 JAKi 僅能過渡，建議早期轉介 <strong>allo-HCT</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>FLT3</strong></td>
+              <td><code>ETV6::FLT3</code><br>t(12;13)(p13;q12)<br><small>另 SPTBN1、GOLGB1、TRIP11</small></td>
+              <td>嗜酸性球<strong>不一定存在</strong></td>
+              <td>典型似 WHO 之 <strong>CEL</strong>；亦曾報告周邊 T 細胞淋巴瘤 (PTCL) 或 T-LBL。</td>
+              <td><strong>侵襲性病程</strong>、易進展復發。FLT3i 作為橋接，建議早期轉介 <strong>allo-HCT</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>ABL1</strong></td>
+              <td><code>ETV6::ABL1</code><br>t(9;12)(q34;p13)<br><small>常為複雜／隱匿插入</small></td>
+              <td>嗜酸性球<strong>不一定存在</strong></td>
+              <td>兒童最常見 <strong>de novo ALL</strong>；成人可見多元急性白血病與慢性骨髓／淋巴表型。</td>
+              <td><strong>侵襲性病程</strong>。<strong>Dasatinib / Nilotinib</strong> 優於 Imatinib；建議早期轉介 <strong>allo-HCT</strong>。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout purple">
+        <strong>⚡ 重要鑑別：以急性淋巴芽球白血病 (ALL) 表現之 MLN-TK 判定原則 (MLNE/INTRO-2)</strong>
+        <ul>
+          <li>初發表現為 B-ALL 或 T-ALL 時，必須證實 TK 基因融合<strong>同時累及骨髓系與淋巴芽球</strong>，方可歸類為 MLN-TK（慢性骨髓腫瘤可能先於、同時出現，或於 ALL 化療後顯現）。</li>
+          <li><strong>明確排除</strong>典型 <code>BCR::ABL1</code>-like (Ph-like) B-ALL 融合基因：<code>EBF1::PDGFRB</code>、<code>ATF7IP::PDGFRB</code>、<code>t(5;9)/STRN3::JAK2</code>、<code>PAX5::JAK2</code> → 這些<strong>依定義不屬於 MLN-TK</strong>。</li>
+          <li><code>ETV6::JAK2</code> 雖屬 <code>PCM1::JAK2</code> 變異型，但逾半數報告為 de novo B-ALL/T-ALL；無骨髓系侵犯之 <code>FLT3</code> 重排亦應歸類為 Ph-like B-ALL 或 de novo T-ALL。
+            <a href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch4-ball-gen" target="_blank" rel="noopener">WHO 5th B-ALL ↗</a> ·
+            <a href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch5-tall" target="_blank" rel="noopener">WHO 5th T-ALL ↗</a>
+          </li>
+        </ul>
+      </div>
+
+      <h3>二、嗜酸性球過多症 (HE) 與嗜酸性球過多症候群 (HES) 國際共識定義 (MS-16~17)</h3>
+      <div class="grid-2">
+        <div class="box">
+          <h4>Table 1：HE 分類與定義（ Valent et al. ）</h4>
+          <ul>
+            <li><strong>周邊血嗜酸性球增多</strong>：<code>&gt;0.5 × 10⁹/L</code>。</li>
+            <li><strong>嗜酸性球過多症 (HE)</strong>：連續 2 次檢查（間隔 ≥1 個月；<em>若具危及生命之器官損傷可立即診斷不延誤治療</em>）周邊血 <strong><code>&gt;1.5 × 10⁹/L</code></strong>，及／或符合<strong>組織 HE</strong>（骨髓嗜酸性球 &gt;20%、病理判斷廣泛組織浸潤、或顯著嗜酸性球顆粒蛋白沉積）。</li>
+            <li><strong>HE<sub>FA</sub>（遺傳／家族性）</strong>：家族群聚、無遺傳性免疫缺陷、排除反應性與腫瘤性。</li>
+            <li><strong>HE<sub>US</sub>（未定意義 / 特發性 HE）</strong>：無潛在病因、無家族史、無器官損傷。</li>
+            <li><strong>HE<sub>N</sub>（原發性／株系性／腫瘤性）</strong>：潛在幹細胞、骨髓或嗜酸性球腫瘤（WHO 定義）。</li>
+            <li><strong>HE<sub>R</sub>（次發性／反應性）</strong>：非株系性嗜酸性球增生，多由細胞激素（如 IL-5）驅動。</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h4>Table 2：HES 分類與定義</h4>
+          <ul>
+            <li><strong>HES 診斷三要件</strong>：① 符合周邊血 HE 標準 ＋ ② 具歸因於組織 HE 之標的器官損傷／功能障礙 ＋ ③ 排除其他主要病因。</li>
+            <li><strong>HE 相關器官損傷定義</strong>：組織明顯嗜酸性球浸潤／顆粒蛋白沉積，合併以下 ≥1 項：(1) <strong>纖維化</strong>（心、肺、腸胃道、皮膚等）；(2) <strong>血栓／血栓栓塞</strong>；(3) 皮膚／黏膜紅斑、水腫／血管性水腫、潰瘍、搔癢、濕疹；(4) 周邊或中樞神經病變。</li>
+            <li><strong>Idiopathic HES（特發性）</strong>：排除所有 HE<sub>N</sub> 與 HE<sub>R</sub> 且有器官損傷。</li>
+            <li><strong>Primary HES (HES<sub>N</sub>)</strong>：伴 WHO 定義之骨髓／幹細胞腫瘤與器官損傷。</li>
+            <li><strong>Secondary HES (HES<sub>R</sub>)</strong>：含<strong>淋巴球變異型 (L-HES)</strong> — 具異常表型之株系性 T 細胞分泌 Th2 細胞激素 (IL-4/5/13)，約 10%–20% 進展為 T 細胞淋巴瘤或 Sézary 症候群。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INITIAL EVALUATION & SECONDARY CAUSES -->
+    <section class="card" id="initial-eval">
+      <div class="sec-header">
+        <h2>🚦 初始評估、診斷線索與次發性嗜酸性球增多排除</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE-1</span>
+          <span class="code-tag">MLNE-A</span>
+          <a class="who-pill" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-cel" target="_blank" rel="noopener">🌳 WHO 5th CEL ↗</a>
+          <a class="who-pill" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-sm" target="_blank" rel="noopener">🌳 WHO 5th SM ↗</a>
+        </div>
+      </div>
+
+      <div class="callout danger">
+        <strong>🚨 緊急處置警訊（所有病人初診必評估）：</strong>
+        <ul>
+          <li>所有病人應於專科醫學中心接受<strong>多專科團隊</strong>評估與治療，並進行心理困擾評估 (NCCN DIS-A)。</li>
+          <li>評估是否需<strong>緊急介入</strong>（特別是疑似或確診嗜酸性球介導之<strong>心臟損傷／心衰竭</strong>、血栓或神經損傷）：必要時應<strong>立即給予口服或高劑量靜脈類固醇</strong>以減輕器官損傷！</li>
+          <li>⚠️ 若懷疑寄生蟲暴露（尤以 <strong><em>Strongyloides stercoralis</em> 糞小桿線蟲</strong>最常見），給類固醇前須警覺超感染 (hyperinfection) 風險，應立即會診感染科並給予適當抗寄生蟲治療。</li>
+        </ul>
+      </div>
+
+      <h3>一、初始鑑別診斷流程 (MLNE-1)</h3>
+      <div class="flow-row">
+        <div class="flow-step">
+          <div class="step-label">Step 1 · 排除反應性 &amp; 尋找腫瘤線索</div>
+          先排除次發性 (HE<sub>R</sub>) 病因 (MLNE-A)。若具以下任一線索高度懷疑原發性 (HE<sub>N</sub>)：<br>
+          • 血清 tryptase 上升<br>
+          • 異常 T 細胞族群<br>
+          • 芽球增加、發育不良、染色體／分子異常、骨髓纖維化<br>
+          • 脾腫大及／或淋巴結腫大
+        </div>
+        <div class="flow-step">
+          <div class="step-label">Step 2 · 關鍵實驗室與骨髓篩檢</div>
+          • 依 WHO 標準排除 <code>BCR::ABL1+</code> CML、PV、ET、PMF、CNL、aCML。<br>
+          • 篩檢 TK 融合基因或染色體異常 (MLNE-3)。<br>
+          • 骨髓 IHC (<code>tryptase/CD117/CD25/CD30/CD2</code>) 與/或流式 (<code>CD117/CD25/CD30/CD2</code>) + 高敏感度 <code>KIT D816V</code> (ASO-qPCR)。<br>
+          • T 細胞流式（首選）/IHC＋株系性檢測。
+        </div>
+        <div class="flow-step">
+          <div class="step-label">Step 3 · 五大診斷分流</div>
+          <strong>1. 檢出 6 大 TK 重排</strong> → MLN-TK (MLNE-2/3)<br>
+          <strong>2. 符合 SM (1主+1次 或 ≥3次)</strong> → 全身性肥大細胞增多症 (SM)<br>
+          <strong>3. 其他株系異常或芽球 5%–&lt;20%</strong> → <strong>CEL, NOS</strong>（WHO 5th 稱 CEL；注意與 CHIP 鑑別）<br>
+          <strong>4. 異常 T 細胞表型/增生</strong> → <strong>L-HE / L-HES</strong>（典型 <code>CD3−/CD4+/CD7−/CD5++</code>）<br>
+          <strong>5. 皆無上述異常</strong> → 有器官損傷：<strong>Idiopathic HES</strong>；無器官損傷：<strong>Idiopathic HE</strong>
+        </div>
+      </div>
+
+      <h3>二、次發性（反應性）嗜酸性球增多常見病因 (MLNE-A)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:20%">類別</th>
+              <th>代表性疾病與臨床重點</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>過敏／過敏反應</strong></td>
+              <td><strong>最常見原因（佔 HE<sub>R</sub> 約 80%）</strong>：氣喘、鼻炎、過敏性鼻炎、過敏性支氣管肺麴菌病 (ABPA)、過敏性腸胃炎。</td>
+            </tr>
+            <tr>
+              <td><strong>感染</strong></td>
+              <td><strong>次常見原因</strong>。寄生蟲（<strong>糞小桿線蟲 <em>Strongyloides</em> 最常見</strong>、犬蛔蟲、旋毛蟲、血吸蟲、包蟲、阿米巴、蛔蟲、鉤蟲、弓漿蟲、肝吸蟲、肺吸蟲、絲蟲）；病毒（HIV、HSV、HTLV-2）；黴菌（球黴菌、組織漿菌、隱球菌、肺囊蟲）；細菌／分枝桿菌。建議會診感染科。</td>
+            </tr>
+            <tr>
+              <td><strong>肺部疾病</strong></td>
+              <td>支氣管擴張症、囊狀纖維化、慢性嗜酸性球肺炎、Löffler 症候群。</td>
+            </tr>
+            <tr>
+              <td><strong>心臟疾病</strong></td>
+              <td>熱帶心內膜纖維化、嗜酸性球心內膜心肌纖維化或心肌炎。</td>
+            </tr>
+            <tr>
+              <td><strong>皮膚疾病</strong></td>
+              <td>異位性皮膚炎、蕁麻疹、濕疹、類天皰瘡、皰疹樣皮膚炎、週期性血管性水腫伴嗜酸性球增多 (Gleich 症候群)。</td>
+            </tr>
+            <tr>
+              <td><strong>結締組織／自體免疫</strong></td>
+              <td>發炎性腸道疾病 (IBD)、乳糜瀉、<strong>EGPA (Churg-Strauss)</strong>、類風濕性關節炎、SLE、結節性多動脈炎、類肉瘤病、系統性硬化症、乾燥症、類天皰瘡、<strong>IgG4 相關疾病</strong>、嗜酸性球筋膜炎。</td>
+            </tr>
+            <tr>
+              <td><strong>藥物</strong></td>
+              <td>Aspirin、NSAIDs、抗生素、<strong>DRESS 症候群</strong>（藥物疹合併嗜酸性球增多及全身症狀）。</td>
+            </tr>
+            <tr>
+              <td><strong>惡性腫瘤</strong></td>
+              <td>實體瘤（通常見於晚期：腎、肺、乳、血管、婦科腫瘤）、何杰金氏與非何杰金氏淋巴瘤（尤以 T 細胞淋巴瘤常見）、ALL、LCH、血管淋巴增生伴嗜酸性球增多 (Kimura 病)。</td>
+            </tr>
+            <tr>
+              <td><strong>代謝／免疫／其他</strong></td>
+              <td>腎上腺功能不全；Hyper-IgE (Job)、Omenn、Wiskott-Aldrich、IgA 缺乏；急慢性 GVHD、實體器官排斥、膽固醇栓塞、L-tryptophan、IL-2 治療、毒油症候群。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. WORKUP & TARGET ORGAN -->
+    <section class="card" id="workup">
+      <div class="sec-header">
+        <h2>🩺 完整診斷檢查與標的器官侵犯評估</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE-2</span>
+          <span class="code-tag">MS-8~9</span>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="box">
+          <h4>一般診斷檢查 (General Diagnostic Studies)</h4>
+          <ul>
+            <li><strong>病史與理學檢查</strong>：皮膚檢查、肝脾觸診、旅遊史、新藥史、反覆感染史、家族嗜酸性球增多史及免疫缺陷徵象（排除原發性免疫缺陷與次發性原因）。</li>
+            <li><strong>血液與生化</strong>：CBC+DC、<strong>周邊血抹片檢閱</strong>（單核球增多、發育不良、嗜酸性球、循環芽球）、CMP 含尿酸、LDH、LFT。</li>
+            <li><strong>發炎與特殊血清指標</strong>：<strong>血清 Tryptase</strong>（在 <code>PDGFRA</code> 與 SM 常升高）、ESR/CRP、定量血清 Ig（含 IgE；注意 IgE 升高不具特異性，亦見於過敏、感染、L-HES、ABPA）。依病史加測 <em>Strongyloides</em> 血清學、糞便 O&amp;P/GI PCR、ANCA/ANA、Aspergillus IgE。</li>
+            <li><strong>骨髓穿刺與切片</strong>：IHC 染色（<code>tryptase</code>、<code>CD117</code>、<code>CD25</code>、<code>CD30</code>、<strong><code>CD2</code></strong>）與／或流式細胞儀（<code>CD117/CD25/CD30/CD2</code>），以及 <strong>reticulin / collagen</strong> 纖維化染色。</li>
+            <li><strong>分子與遺傳檢測</strong>：
+              <ul>
+                <li>周邊血 <code>PDGFRA</code> 重排檢測：<strong>FISH (CHIC2 del)</strong> 及／或巢式 RT-qPCR。</li>
+                <li>確認性 FISH（PB 或 BM）：若核型見 <code>4q12 (PDGFRA)</code>、<code>5q31~33 (PDGFRB)</code>、<code>8p11~12 (FGFR1)</code>、<code>9p24 (JAK2)</code>、<code>9q34 (ABL1)</code>、<code>13q12 (FLT3)</code>。</li>
+                <li>T 細胞免疫表型流式（首選）／IHC 與分子株系性分析（懷疑 L-HES 時）。</li>
+                <li><strong>骨髓系突變 NGS panel</strong>（註：<code>FLT3</code> 融合建議優先用 RT-PCR 而非 DNA NGS）。</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <h4>標的器官侵犯評估 (Target Organ Involvement)</h4>
+          <p><small>依臨床表現會診各次專科；通常需要<strong>器官導向切片</strong>以證實組織嗜酸性球浸潤與器官損傷。</small></p>
+          <ul>
+            <li><strong>基本影像與心肺篩檢</strong>：胸部 X 光、心電圖 (ECG)、症狀導向全身 CT/MRI。</li>
+            <li><strong>❤️ 心臟（極重要！）</strong>：測 <strong>Cardiac Troponin</strong> 及／或 <strong>NT-proBNP</strong>；若升高或有心臟損傷徵象，安排<strong>心臟超音波 (ECHO)</strong> 及／或<strong>心臟 MRI</strong>（<code>FIP1L1::PDGFRA</code> 尤易併發心內膜心肌血栓與纖維化）。</li>
+            <li><strong>🫁 肺部侵犯</strong>：肺功能檢查、支氣管鏡＋支氣管肺泡灌洗 (BAL)、肺切片。</li>
+            <li><strong>🍽️ 腸胃道侵犯</strong>：內視鏡＋相關黏膜切片，加做 IHC（<code>tryptase/CD117/CD25/CD30/CD2</code>）與／或流式細胞儀。</li>
+            <li><strong>肝臟／神經</strong>：肝切片；神經病變做肌電圖 (EMG) 與神經切片。</li>
+            <li><strong>👂 耳鼻喉症狀</strong>：評估鼻竇炎、鼻息肉、感音神經性聽損等。</li>
+            <li><strong>皮膚／筋膜</strong>：皮膚切片；疑似<strong>嗜酸性球筋膜炎</strong>須做<strong>包含筋膜之深層切片</strong>＋MRI。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DIAGNOSTIC TESTING ALGORITHM + INTERACTIVE HELPER + STAGING -->
+    <section class="card" id="algorithm">
+      <div class="sec-header">
+        <h2>🔬 TK 基因融合檢測流程、互動決策工具與三步驟分期</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE-3</span>
+          <span class="code-tag">MLNE-4</span>
+        </div>
+      </div>
+
+      <h3>一、互動式 MLN-TK 核型／臨床線索 → 檢測與標靶快速決策工具</h3>
+      <div class="box">
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="algoScenario">選擇染色體核型／斷裂點或臨床情境</label>
+            <select id="algoScenario">
+              <option value="normal_pdgfra">核型正常 — 典型男性、tryptase↑、脾腫大（高度懷疑 PDGFRA）</option>
+              <option value="normal_neg_pdgfra">核型正常 — PDGFRA FISH 陰性但臨床仍高度懷疑 MLN-TK</option>
+              <option value="abn_4q12">核型異常 — 4q12 斷裂點（罕見非 FIP1L1 之 PDGFRA 重排）</option>
+              <option value="abn_5q31">核型異常 — 5q31~33 斷裂點 / t(5;12)（疑似 PDGFRB）</option>
+              <option value="abn_8p11">核型異常 — 8p11~12 斷裂點 / t(8;13)（疑似 FGFR1）</option>
+              <option value="abn_9p24">核型異常 — 9p24 斷裂點 / t(8;9)（疑似 JAK2）</option>
+              <option value="abn_13q12">核型異常 — 13q12 斷裂點 / t(12;13)（疑似 FLT3）</option>
+              <option value="abn_9q34">核型異常 — 9q34 斷裂點 / t(9;12)（疑似 ABL1）</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="algoPhase">選擇疾病期別 (MLNE-4)</label>
+            <select id="algoPhase">
+              <option value="cp">慢性期（BM/PB 芽球 &lt;20% 且無 EMD）</option>
+              <option value="bp_myeloid">芽球期 — 骨髓系 (AML / 骨髓肉瘤 EMD)</option>
+              <option value="bp_lymphoid">芽球期 — 淋巴系 (B-ALL / T-ALL / LBL EMD)</option>
+              <option value="bp_mixed">芽球期 — 混合表型 (MPAL)</option>
+            </select>
+          </div>
+        </div>
+        <div id="algoOutput" class="callout ok"></div>
+      </div>
+
+      <h3>二、三步驟診斷與分期考量 (MLNE-4)</h3>
+      <div class="flow-row">
+        <div class="flow-step">
+          <div class="step-label">Step 1 · 疾病範圍 (Disease Extent)</div>
+          侵犯範圍包含 <strong>BM、PB、EMD</strong> 或全部？<br>
+          👉 若臨床懷疑髓外病灶 (EMD)，安排影像檢查確認。
+        </div>
+        <div class="flow-step">
+          <div class="step-label">Step 2 · 疾病期別 (Disease Stage)</div>
+          BM/PB 為慢性期或芽球期？<br>
+          • <strong>慢性期</strong>：MPN 或 MDS/MPN（有無嗜酸性球皆可），骨髓可見間質性非典型肥大細胞。<br>
+          • <strong>加速期</strong>：無正式定義，比照 CML 採 BM/PB <strong>10%–19% 芽球</strong>。<br>
+          • <strong>芽球期</strong>：BM/PB <strong>≥20% 芽球</strong>，或<strong>只要存在 EMD 即代表芽球期成分</strong>（即使 BM/PB 呈 MPN 樣表現）。
+        </div>
+        <div class="flow-step">
+          <div class="step-label">Step 3 · 疾病譜系 (Disease Lineage)</div>
+          判定 BM/PB 與 EMD 各自之細胞譜系！<br>
+          👉 透過<strong>免疫表型分析</strong>判定骨髓系、B/T 淋巴系或混合表型。<strong>注意：EMD 的譜系可能與 BM/PB 完全不同！</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CYTOGENETIC & MOLECULAR PRINCIPLES -->
+    <section class="card" id="molecular">
+      <div class="sec-header">
+        <h2>🧬 細胞遺傳與分子檢測原則及融合伴侶總表</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE-B (1–5 of 5)</span>
+          <span class="code-tag">MS-9~11</span>
+        </div>
+      </div>
+
+      <div class="callout warn">
+        <strong>🧪 實驗室與判讀關鍵陷阱 (MLNE-B)：</strong>
+        <ul>
+          <li><strong>不可使用脫鈣骨髓做 FISH</strong>：脫鈣骨髓會產生黃色自體螢光，嚴重干擾 <code>FIP1L1::PDGFRA</code> FISH 判讀！PB 與 BM FISH 敏感度相當，但低株系量可能偽陰性，<strong>「FISH (CHIC2 缺失) ＋ 巢式 RT-PCR」雙軌併用</strong>為最敏感策略（RT-qPCR 敏感度達 0.01%–0.001%，但因 <code>FIP1L1</code> 斷裂點多變，RT-qPCR 不適合單獨用於初診篩檢，較適合治療後 MRD 監測）。</li>
+          <li><strong>t(5;12) 不一定就是 PDGFRB</strong>：5q31~33 區域亦含非 TK 基因（如 <code>IL-3</code>、<code>ACSL6</code>），若非 <code>PDGFRB</code> 重排則對 <strong>Imatinib 具抗藥性</strong>！故所有 5q31~33 斷裂點<strong>皆須做 PDGFRB break-apart FISH 確認</strong>；偶見正常核型帶隱匿性 <code>PDGFRB</code> 重排（如 <code>TNIP1::PDGFRB</code>）。</li>
+          <li><strong>ETV6::ABL1 易被常規核型與 FISH 漏失</strong>：形成 <code>ETV6::ABL1</code> 需至少 3 處染色體斷裂且常為隱匿性插入，建議以 <strong>ETV6 + ABL1 雙探針 FISH、RT-PCR 或 RNA-seq / NGS 融合套組</strong>確認。</li>
+          <li><strong>微陣列晶片 (CMA / CGAT / SNP-A / aCGH)</strong>：當株系比例 ≥20% 時可偵測 4q12 微小缺失，但臨床普及度較低。</li>
+        </ul>
+      </div>
+
+      <h3>Table 2：六大 TK 基因融合之診斷檢測工具比較 (MLNE-B 4 of 5)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>TK 基因</th>
+              <th>代表性基因重排</th>
+              <th>染色體位置</th>
+              <th>標準核型可否檢出？</th>
+              <th>建議診斷檢測方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>PDGFRA</strong></td>
+              <td><code>FIP1L1::PDGFRA</code></td>
+              <td><code>4q12</code></td>
+              <td><span class="badge b-warn">No（不可見）</span></td>
+              <td><strong>FISH (CHIC2 deletion)</strong>、RT-PCR（其他罕見伴侶可用 break-apart FISH／核型）</td>
+            </tr>
+            <tr>
+              <td><strong>PDGFRB</strong></td>
+              <td><code>ETV6::PDGFRB</code></td>
+              <td><code>5q31~33</code></td>
+              <td><span class="badge b-cat1">Yes</span></td>
+              <td>標準核型、<strong>FISH (break-apart)</strong>、RT-PCR（隱匿性個案考慮 NGS/RNA-seq）</td>
+            </tr>
+            <tr>
+              <td><strong>FGFR1</strong></td>
+              <td><code>ZMYM2::FGFR1</code></td>
+              <td><code>8p11~12</code></td>
+              <td><span class="badge b-cat1">Yes</span></td>
+              <td>標準核型、<strong>FISH (break-apart)</strong>、RT-PCR</td>
+            </tr>
+            <tr>
+              <td><strong>JAK2</strong></td>
+              <td><code>PCM1::JAK2</code></td>
+              <td><code>9p24</code></td>
+              <td><span class="badge b-cat1">Yes</span></td>
+              <td>標準核型、<strong>FISH (break-apart)</strong>、RT-PCR</td>
+            </tr>
+            <tr>
+              <td><strong>FLT3</strong></td>
+              <td><code>ETV6::FLT3</code></td>
+              <td><code>13q12</code></td>
+              <td><span class="badge b-cat1">Yes</span></td>
+              <td>標準核型、<strong>FISH (break-apart)</strong>、RT-PCR（RT-PCR 可能優於 NGS）</td>
+            </tr>
+            <tr>
+              <td><strong>ABL1</strong></td>
+              <td><code>ETV6::ABL1</code></td>
+              <td><code>9q34</code></td>
+              <td><span class="badge b-cat2b">Yes*（常不確定）</span></td>
+              <td>核型*、FISH*（易漏微小插入）、<strong>RT-PCR、RNA-sequencing / NGS 融合套組</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Table 1：MLN-TK 已知融合伴侶基因總表 (MLNE-B 3 of 5)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>TK 基因 (位置)</th>
+              <th>最常見伴侶基因</th>
+              <th>其他已知伴侶基因</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>PDGFRA (4q12)</strong></td>
+              <td><code>FIP1L1 (4q12)</code></td>
+              <td>BCR (22q11.23), ETV6 (12p13), KIF5B (10p11), CDK5RAP2 (9q33), STRN (2p24), TNKS2 (10q23), FOXP1 (3p14)<br><small>※ 另於 FIP1L1::PDGFRA 陰性 HES 曾發現 exon 9–19 活化點突變，部分對 Imatinib 有反應。</small></td>
+            </tr>
+            <tr>
+              <td><strong>PDGFRB (5q31-33)</strong></td>
+              <td><code>ETV6 (12p13)</code></td>
+              <td>(&gt;30–40 種) SPTBN1, TPM3, PDE4DIP, SPDR, WDR48, GOLGA4, GOLGB1, PRKG2, DIAPH1, TNIP1, KANK1, SART3, CEP85L, CCDC6, GIT2, NDEL1, HIP1, GPIAP1, NIN, SPECC1, ERC1, TRIP11, DTD1, RABEP1, MYO18A, MPRIP, NDE1, TP53BP1, CPSF6, BIN2, CCDC88C 等</td>
+            </tr>
+            <tr>
+              <td><strong>FGFR1 (8p11)</strong></td>
+              <td><code>ZMYM2 (13q12)</code> (~50%)</td>
+              <td>CNTRL (9q33, ~15%), FGFR1OP (6q27, ~10%), BCR (22q11), LRRFIP1, RANBP2, SQSTM1, CUX1, TRIM24, TPR1, HERV-K, FGFR1OP2, MYO18A, PCM1, CPSF6, TFG</td>
+            </tr>
+            <tr>
+              <td><strong>JAK2 (9p24)</strong></td>
+              <td><code>PCM1 (8p21)</code></td>
+              <td>ETV6 (12p13), BCR (22q11)</td>
+            </tr>
+            <tr>
+              <td><strong>FLT3 (13q12)</strong></td>
+              <td><code>ETV6 (12p13)</code></td>
+              <td>SPTBN1 (2p16), GOLGB1 (3q12), TRIP11 (14q32), NTRK3 (15q25), LYN (8q12), SYK (9q22)（文獻亦見 ZMYM2）</td>
+            </tr>
+            <tr>
+              <td><strong>ABL1 (9q34)</strong></td>
+              <td><code>ETV6 (12p13)</code></td>
+              <td>其他複雜重排亦偶有報告</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7. ROLE OF NGS -->
+    <section class="card" id="ngs">
+      <div class="sec-header">
+        <h2>🧪 次世代定序 (NGS) 在 MLN-TK 診斷中的角色</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE-C</span>
+          <span class="code-tag">MS-11~12</span>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="box">
+          <h4>1. 區分原發性 (HE<sub>N</sub>) 與次發性 (HE<sub>R</sub>) 及重歸類 CEL</h4>
+          <ul>
+            <li>在無六大 TK 融合基因之特發性 HES 病人中，NGS 可檢出驅動突變（檢出率因基因數 23–88 個而異，約 <strong>11%–53%</strong>），以 DNA 甲基化／染色質修飾基因最常見：<code>TET2</code>、<code>ASXL1</code>、<code>EZH2</code>、<code>SETBP1</code>，以及 <code>DNMT3A</code>、<code>CBL</code>、<code>NOTCH1</code>、<code>JAK2<sup>ex13InDel</sup></code>。</li>
+            <li><strong>活化性 <code>STAT5B N642H</code> 突變</strong>：在嗜酸性球增多族群發生率約 <strong>1.6%</strong> (27/1715)；單獨出現即與較短整體存活期 (OS) 相關，建議重歸類為 <strong>CEL-NOS</strong>。</li>
+            <li><strong>謹慎區分 CHIP</strong>：判讀 NGS 結果必須評估變異的致病性與嗜酸性球增多之相關性，整合骨髓型態與細胞遺傳結果，避免將<strong>未定潛能株系性造血 (CHIP)</strong> 誤判為 CEL。</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h4>2. MLN-TK 合併額外突變與新穎融合基因探索</h4>
+          <ul>
+            <li>61 例 MLN-TK 分析顯示 <strong>23% (14/61)</strong> 具至少一項額外突變（<code>ASXL1, BCOR, DNMT3A, TET2, RUNX1, ETV6, NRAS, STAT5B, ZRSR2</code>）：
+              <ul>
+                <li><strong>FGFR1 重排</strong>：額外突變率高達 <strong>83% (5/6)</strong>，且全數帶有 <strong><code>RUNX1</code> 突變</strong>！</li>
+                <li><code>PDGFRA</code>：14%；<code>PDGFRB</code>：23%；<code>PCM1::JAK2</code>：14%。</li>
+              </ul>
+            </li>
+            <li><strong>FISH 全陰性但臨床高度懷疑時</strong>：可使用 <strong>NGS、RNA 融合套組 (RNA fusion panel) 或 aCGH</strong> 偵測隱匿性或新穎 TK 融合基因，並建議與血液病理科醫師討論。</li>
+            <li>目前額外突變對 MLN-TK 預後的獨立影響仍待進一步研究。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TREATMENT PROTOCOLS BY GENE (TABS) -->
+    <section class="card" id="treatment">
+      <div class="sec-header">
+        <h2>💊 六大基因重排治療流程速查 (MLNE-5 ~ MLNE-9)</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE-5~9</span>
+          <span class="code-tag">MS-12~15</span>
+        </div>
+      </div>
+
+      <div class="tabs" id="txTabs">
+        <button class="tab-btn active" data-tab="tab-pdgfra">🟢 PDGFRA (MLNE-5)</button>
+        <button class="tab-btn" data-tab="tab-pdgfrb">🟢 PDGFRB (MLNE-6)</button>
+        <button class="tab-btn" data-tab="tab-fgfr1">🔴 FGFR1 (MLNE-7)</button>
+        <button class="tab-btn" data-tab="tab-jak2">🟠 JAK2 (MLNE-8)</button>
+        <button class="tab-btn" data-tab="tab-abl1flt3">🟣 ABL1 / FLT3 (MLNE-9)</button>
+      </div>
+
+      <!-- TAB 1: PDGFRA -->
+      <div class="tab-panel active" id="tab-pdgfra">
+        <div class="callout ok">
+          <strong>核心原則 (MLNE-5)：</strong><code>FIP1L1::PDGFRA</code> 或其他 <code>PDGFRA</code> 重排對 <strong>Imatinib 極度敏感</strong>！絕大多數病人 1 個月達 CHR、3 個月達 CCyR (FISH)。若檢測陰性但臨床表型高度符合，仍可考慮嘗試 Imatinib。
+        </div>
+        <div class="grid-2">
+          <div class="box">
+            <h4>慢性期 (Chronic Phase)</h4>
+            <ul>
+              <li><strong>首選處方</strong>：<strong>Imatinib 100 mg QD</strong>。</li>
+              <li><strong>❤️ 心臟保護必備</strong>：若伴心臟侵犯症狀／徵象（含 <strong>troponin 上升、NT-proBNP 升高或 ECHO 異常</strong>），啟動 Imatinib 時須<strong>併用類固醇 7–10 天</strong>（預防心原性休克／心肌壞死），並建議<strong>會診心臟科</strong>。</li>
+              <li><strong>3 個月評估</strong>：監測 CBC 與嗜酸性球、臨床相關影像（確認標的器官／EMD 反應）、<strong>3 個月測 PB 或 BM FISH</strong>（標準核型無法偵測！）及 RT-PCR（若有）。</li>
+              <li><strong>達成 CHR + CCyR 後維持</strong>：持續 <strong>Imatinib 100 mg QD</strong>（持續緩解者維持劑量可低至 <strong>100–200 mg 每週一次</strong>，少數病人可能需至 400 mg/day）；每 <strong>3–6 個月</strong>監測血液學、FISH 與 RT-PCR。</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h4>芽球期 (Blast Phase) 與失去療效處置</h4>
+            <ul>
+              <li><strong>芽球期（≥20% 芽球或 EMD）</strong>：<strong>Imatinib 100–400 mg QD</strong>（有心臟侵犯同樣併用類固醇 7–10 天＋心臟科會診）。</li>
+              <li><strong>誘導化療後才確診者</strong>：可將 Imatinib 加入 AML 或 ALL 誘導化療（參照 <a href="https://lichiahans.github.io/aml-nccn-guide/" target="_blank" rel="noopener">AML</a> / <a href="https://lichiahans.github.io/all-nccn-guide/" target="_blank" rel="noopener">ALL 個論</a>），或考慮轉回 Imatinib 單藥。</li>
+              <li><strong>失去 CHR / FISH / RT-PCR 反應</strong>：
+                <ol>
+                  <li>評估服藥順從性與藥物交互作用。</li>
+                  <li>評估細胞遺傳／分子株系演進，特別篩檢 Imatinib 抗藥性突變：<strong><code>PDGFRA T674I</code> 與 <code>D842V</code></strong>。</li>
+                  <li>考慮 <strong>allo-HCT 評估</strong>。</li>
+                  <li>若檢出抗藥突變 → 考慮具潛在活性之 TKI 或轉介臨床試驗。</li>
+                </ol>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout purple">
+          <strong>💊 抗藥突變與停藥重要註記 (註腳 u, v, MS-13)：</strong>
+          <ul>
+            <li><strong>Avapritinib (<code>PDGFRA D842V</code>)</strong>：已 FDA 核准用於 SM 及 <code>PDGFRA</code> exon 18 (含 D842V) GIST；對 Imatinib 抗藥之 <code>D842V</code> 突變 MLN-TK 具潛在活性，<strong>優先轉介臨床試驗</strong>而非標示外使用。（Nilotinib、Ponatinib、Sorafenib 對 T674I/D842V 僅有限活性。）</li>
+            <li><strong>停藥 (TFR) 警語</strong>：達成 CMR 後停用 Imatinib 之 12 個月無復發存活約 57%–91%、24 個月約 42%–65%（雖復發後重啟多可再達緩解）；目前缺乏明確停藥篩選標準，<strong>臨床試驗外不建議停藥</strong>。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TAB 2: PDGFRB -->
+      <div class="tab-panel" id="tab-pdgfrb">
+        <div class="callout ok">
+          <strong>核心原則 (MLNE-6)：</strong><code>PDGFRB</code> 重排同樣對 <strong>Imatinib 高度敏感</strong>，但誘導劑量通常較高（<strong>400 mg QD</strong>），達成完全反應後可考慮減量至 100 mg QD。
+        </div>
+        <div class="grid-2">
+          <div class="box">
+            <h4>慢性期 (Chronic Phase)</h4>
+            <ul>
+              <li><strong>首選處方</strong>：<strong>Imatinib 100–400 mg QD（誘導劑量一般採 400 mg QD）</strong>。</li>
+              <li><strong>心臟侵犯處置</strong>：若有心臟侵犯徵象（troponin↑／ECHO 異常），併用<strong>類固醇 7–10 天</strong>並會診心臟科。</li>
+              <li><strong>3 個月評估</strong>：監測 CBC 與嗜酸性球、標的器官／EMD 影像、<strong>3 個月測 PB 或 BM 標準核型及／或 FISH</strong>、RT-PCR（若有）。</li>
+              <li><strong>維持與減量</strong>：持續 Imatinib 100–400 mg QD；達成 CHR (1 個月) 與 CCyR (3 個月) 後，可考慮<strong>減量至 100 mg QD</strong>。每 3–6 個月監測。</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h4>芽球期 (Blast Phase) 與失去療效處置</h4>
+            <ul>
+              <li><strong>芽球期</strong>：<strong>Imatinib 100–400 mg QD（一般採 400 mg QD 誘導）</strong>，有心臟侵犯併用類固醇 7–10 天。</li>
+              <li><strong>誘導化療後才發現重排者</strong>：將 Imatinib 加入 AML 或 ALL 型誘導化療，或考慮 Imatinib 單藥。</li>
+              <li><strong>失去療效</strong>：評估順從性 → 檢驗細胞遺傳／分子株系演進含 <code>PDGFRB</code> 突變（體外見 T681I，臨床極罕見）→ 若檢出抗藥性突變，<strong>考慮具潛在活性 TKI 或轉介臨床試驗</strong>。</li>
+              <li><strong>停藥警語</strong>：<code>PDGFRB</code> 重排停用 Imatinib 之可行性尚未經評估，<strong>不建議常規停藥</strong>。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: FGFR1 -->
+      <div class="tab-panel" id="tab-fgfr1">
+        <div class="callout danger">
+          <strong>⚡ 高度侵襲性警訊 (MLNE-7)：</strong><code>FGFR1</code> 重排病程極具侵襲性，慢性期會快速進展至芽球期！<strong>異體造血幹細胞移植 (allo-HCT) 是唯一具潛在治癒性的選項，一般皆建議早期轉介！</strong>
+        </div>
+        <div class="grid-2">
+          <div class="box">
+            <h4>慢性期治療選項</h4>
+            <ul>
+              <li><strong>首選 (Preferred)</strong> <span class="badge b-pref">Preferred</span>：
+                <ul>
+                  <li><strong>臨床試驗</strong> 或 <strong>Pemigatinib</strong>（FDA 核准用於成人 R/R <code>FGFR1</code> MLNE）。</li>
+                </ul>
+              </li>
+              <li><strong>其他建議 (Other recommended)</strong>：具抗 FGFR1 活性 TKI（如 <strong>Midostaurin</strong> 或 <strong>Ponatinib</strong>）。</li>
+              <li><strong>共同目標</strong>：符合資格者<strong>皆應考慮早期轉介 allo-HCT</strong>（<a href="https://lichiahans.github.io/hsct-nccn-guide/" target="_blank" rel="noopener">HSCT 個論 ↗</a>）。</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h4>芽球期治療選項（須同時考量 BM/PB 與 EMD 之譜系）</h4>
+            <ul>
+              <li><strong>首選 (Preferred)</strong> <span class="badge b-pref">Preferred</span>：<strong>臨床試驗</strong> 或 <strong>Pemigatinib</strong>，並<strong>考慮早期轉介 allo-HCT</strong>（若符合資格）。</li>
+              <li><strong>其他建議（依譜系選擇化療）</strong>：
+                <ul>
+                  <li><strong>骨髓系 (Myeloid)</strong>：抗 FGFR1 TKI (<code>Midostaurin/Ponatinib</code>) ± AML 誘導化療；或 <strong><code>Pemigatinib</code> + AML 誘導化療</strong> → 評估 allo-HCT。</li>
+                  <li><strong>淋巴系 (Lymphoid)</strong>：抗 FGFR1 TKI (<code>Midostaurin/Ponatinib</code>) ± ALL 誘導化療；或 <strong><code>Pemigatinib</code> + ALL 誘導化療</strong> → 評估 allo-HCT。</li>
+                  <li><strong>混合表型 (Mixed)</strong>：依免疫表型與病人狀況個案評估選用 AML 或 ALL 誘導方案。</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout info">
+          <strong>📊 FIGHT-203 第二期關鍵試驗數據 (Verstovsek S, et al. <em>NEJM Evid</em> 2025; MS-14)：</strong>
+          納入 45 例 <code>FGFR1</code> 重排 MLNE 進行療效分析（其中 13 例成功橋接至 allo-HCT）：
+          <ul>
+            <li>整體中央審查完全反應率 (CR) <strong>74%</strong>、完全細胞遺傳反應率 (CCyR) <strong>73%</strong>。</li>
+            <li><strong>慢性期 vs 芽球期</strong>：CR <strong>96% vs 44%</strong>；CCyR <strong>88% vs 50%</strong>；中位無惡化存活期 (PFS) 達 <strong>73.9 個月</strong>。</li>
+            <li>最常見 Grade ≥3 治療相關不良反應：口腔炎 (19%)、貧血 (17%)。</li>
+            <li><em>移植後維持</em>：單一病例報告顯示 allo-HCT 後監測 MRD 並以 TKI (如 Ponatinib) 或去甲基化藥物 (5-azacytidine) 維持可能有效，高復發風險者可考慮。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TAB 4: JAK2 -->
+      <div class="tab-panel" id="tab-jak2">
+        <div class="callout danger">
+          <strong>⚡ 高度侵襲性警訊 (MLNE-8)：</strong><code>JAK2</code> 重排（以 <code>PCM1::JAK2</code> 最常見）具侵襲性病程，單用 JAK 抑制劑通常無法維持長期緩解，<strong>allo-HCT 為唯一潛在治癒選項，建議早期轉介</strong>！（注意與 Ph-like ALL 鑑別。）
+        </div>
+        <div class="grid-2">
+          <div class="box">
+            <h4>慢性期治療選項</h4>
+            <ul>
+              <li><strong>首選 (Preferred)</strong> <span class="badge b-pref">Preferred</span>：<strong>臨床試驗</strong>。</li>
+              <li><strong>其他建議</strong> <span class="badge b-new">v1.2026 更新</span>：抗 JAK2 TKI — <strong>Ruxolitinib</strong>（最常用），或考慮其他 JAK 抑制劑（<strong>Fedratinib、Momelotinib 或 Pacritinib</strong>；若無法取得或不耐受 Ruxolitinib 時依仿單使用）。</li>
+              <li><strong>共同目標</strong>：符合資格者<strong>考慮早期轉介 allo-HCT</strong>。</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h4>芽球期治療選項</h4>
+            <ul>
+              <li><strong>首選 (Preferred)</strong> <span class="badge b-pref">Preferred</span>：<strong>臨床試驗</strong> ＋ <strong>考慮早期轉介 allo-HCT</strong>。</li>
+              <li><strong>其他建議（依譜系）</strong>：
+                <ul>
+                  <li><strong>骨髓系</strong>：抗 JAK2 TKI（<code>Ruxolitinib</code> 或其他 JAKi）± AML 型誘導化療 → 評估 allo-HCT。</li>
+                  <li><strong>淋巴系</strong>：抗 JAK2 TKI（<code>Ruxolitinib</code> 或其他 JAKi）± ALL 型誘導化療 → 評估 allo-HCT。</li>
+                  <li><strong>混合表型</strong>：視免疫表型個案擇一誘導方案 → 評估 allo-HCT。</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 5: ABL1 / FLT3 -->
+      <div class="tab-panel" id="tab-abl1flt3">
+        <div class="callout danger">
+          <strong>⚡ 高度侵襲性警訊 (MLNE-9)：</strong><code>ABL1</code> 與 <code>FLT3</code> 重排病程具侵襲性且易復發進展，<strong>allo-HCT 為唯一潛在治癒選項，建議早期轉介</strong>！（注意與 Ph-like ALL 鑑別。）
+        </div>
+        <div class="grid-2">
+          <div class="box">
+            <h4>慢性期：抗 ABL1 vs 抗 FLT3 TKI 選項</h4>
+            <ul>
+              <li><strong>抗 ABL1 活性 TKI (<code>ETV6::ABL1</code>)</strong>：
+                <ul>
+                  <li><strong>首選 (Preferred)</strong> <span class="badge b-pref">Preferred</span>：<strong>臨床試驗</strong>、<strong>Dasatinib</strong>、<strong>Nilotinib</strong>（在 <code>ETV6::ABL1</code> 誘導持久完全緩解優於 Imatinib！）。</li>
+                  <li><strong>其他建議</strong>：<strong>Asciminib</strong>、<strong>Bosutinib</strong>、<strong>Imatinib</strong>、<strong>Ponatinib</strong>。</li>
+                </ul>
+              </li>
+              <li><strong>抗 FLT3 活性 TKI (<code>ETV6::FLT3</code>)</strong>：
+                <ul>
+                  <li><strong>首選 (Preferred)</strong> <span class="badge b-pref">Preferred</span>：<strong>臨床試驗</strong>。</li>
+                  <li><strong>其他建議</strong>：<strong>Gilteritinib</strong>、<strong>Midostaurin</strong>、<strong>Quizartinib</strong>、<strong>Sorafenib</strong>、<strong>Sunitinib</strong>。</li>
+                </ul>
+              </li>
+              <li><strong>共同目標</strong>：符合資格者<strong>皆須考慮早期轉介 allo-HCT</strong>。</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h4>芽球期治療選項（ABL1 與 FLT3 共通）</h4>
+            <ul>
+              <li><strong>首選 (Preferred)</strong> <span class="badge b-pref">Preferred</span>：<strong>臨床試驗</strong> ＋ <strong>考慮早期轉介 allo-HCT</strong>。</li>
+              <li><strong>其他建議（依譜系）</strong>：
+                <ul>
+                  <li><strong>骨髓系</strong>：抗 ABL1 或抗 FLT3 TKI ± AML 型誘導化療 → 評估 allo-HCT。</li>
+                  <li><strong>淋巴系</strong>：抗 ABL1 或抗 FLT3 TKI ± ALL 型誘導化療 → 評估 allo-HCT。</li>
+                  <li><strong>混合表型</strong>：依免疫表型與臨床因素個案選用 AML 或 ALL 誘導方案 → 評估 allo-HCT。</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TKI & TRANSPLANT SUMMARY TABLE -->
+    <section class="card" id="tki-summary">
+      <div class="sec-header">
+        <h2>📊 六大基因重排 TKI 標靶、抗藥與移植策略一覽表</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MS-12~15</span>
+          <a class="who-pill" href="https://lichiahans.github.io/hsct-nccn-guide/" target="_blank" rel="noopener">🧬 HSCT 移植個論 ↗</a>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>基因重排</th>
+              <th>首選標靶 / 策略</th>
+              <th>其他建議 TKI</th>
+              <th>早期轉介 allo-HCT？</th>
+              <th>關鍵臨床備註</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>PDGFRA</strong></td>
+              <td><strong>Imatinib 100 mg QD</strong><br><small>(芽球期 100–400 mg QD)</small></td>
+              <td>抗藥突變 <code>D842V</code> → 優先考慮 <strong>Avapritinib 臨床試驗</strong></td>
+              <td><span class="badge b-cat1">僅限失去療效／抗藥</span></td>
+              <td>心臟侵犯併用類固醇 7–10 天；維持期可低至 100–200 mg QW；抗藥查 <code>T674I / D842V</code>。</td>
+            </tr>
+            <tr>
+              <td><strong>PDGFRB</strong></td>
+              <td><strong>Imatinib 400 mg QD</strong> 誘導<br><small>(緩解後可減至 100 mg QD)</small></td>
+              <td>若檢出抗藥突變 → 潛在活性 TKI 或臨床試驗</td>
+              <td><span class="badge b-cat1">僅限失去療效／抗藥</span></td>
+              <td>心臟侵犯併用類固醇 7–10 天；非 <code>PDGFRB</code> 之 t(5;12) 對 Imatinib 無效。</td>
+            </tr>
+            <tr>
+              <td><strong>FGFR1</strong></td>
+              <td><strong>臨床試驗</strong> 或 <strong>Pemigatinib</strong></td>
+              <td>Midostaurin、Ponatinib</td>
+              <td><span class="badge b-warn">強烈建議早期轉介</span></td>
+              <td>Pemigatinib 為 FDA 核准 (R/R)；FIGHT-203 慢性期 CR 96%、中位 PFS 73.9m。</td>
+            </tr>
+            <tr>
+              <td><strong>JAK2</strong></td>
+              <td><strong>臨床試驗</strong></td>
+              <td><strong>Ruxolitinib</strong>（最常用）、Fedratinib、Momelotinib、Pacritinib</td>
+              <td><span class="badge b-warn">強烈建議早期轉介</span></td>
+              <td>不耐受或無法取得 Ruxolitinib 時可依仿單改用其他 JAKi；單用緩解期有限。</td>
+            </tr>
+            <tr>
+              <td><strong>ABL1</strong></td>
+              <td><strong>臨床試驗</strong>、<strong>Dasatinib</strong>、<strong>Nilotinib</strong></td>
+              <td>Asciminib、Bosutinib、Imatinib、Ponatinib</td>
+              <td><span class="badge b-warn">強烈建議早期轉介</span></td>
+              <td>Dasatinib / Nilotinib 誘導持久緩解優於 Imatinib。</td>
+            </tr>
+            <tr>
+              <td><strong>FLT3</strong></td>
+              <td><strong>臨床試驗</strong></td>
+              <td>Gilteritinib、Midostaurin、Quizartinib、Sorafenib、Sunitinib</td>
+              <td><span class="badge b-warn">強烈建議早期轉介</span></td>
+              <td>多數 FLT3i 證據係外推自 AML 或個案報告，用於移植前減瘤橋接。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><small>※ 對於 <code>FGFR1</code>、<code>JAK2</code>、<code>ABL1</code>、<code>FLT3</code> 芽球期，TKI ± 誘導化療之合併安全性與給藥順序（同步或序列）尚未有正式前瞻性比較，主要作為橋接 allo-HCT 前之減瘤治療。</small></p>
+    </section>
+
+    <!-- 10. RESPONSE CRITERIA & FOLLOW-UP -->
+    <section class="card" id="response">
+      <div class="sec-header">
+        <h2>📈 療效評估標準與追蹤時程</h2>
+        <div class="sec-tags">
+          <span class="code-tag">MLNE-D</span>
+          <span class="code-tag">MS-13, MS-15</span>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="box">
+          <h4>MLN International Working Group (2023) 綜合療效標準</h4>
+          <ul>
+            <li>NCCN 指引正式引用 <strong>Shomali W, Colucci P, George TI, et al. <em>Leukemia</em> 2023;37:981–987</strong> 之 MLN-TK 綜合療效標準。</li>
+            <li>療效評估應涵蓋四大面向：
+              <ol>
+                <li><strong>血液學反應 (CHR)</strong>：周邊血計數與嗜酸性球正常化（<code>PDGFRA/B</code> 通常於 <strong>1 個月</strong>達成）。</li>
+                <li><strong>細胞遺傳反應 (CCyR)</strong>：FISH（<code>PDGFRA</code> 必用 FISH）或標準核型轉陰（<code>PDGFRA/B</code> 通常於 <strong>3 個月</strong>達成）。</li>
+                <li><strong>分子反應 (CMR / MRD)</strong>：RT-PCR / RT-qPCR 追蹤融合轉錄本。</li>
+                <li><strong>標的器官與 EMD 反應</strong>：臨床相關影像學檢查證實髓外病灶與器官損傷改善。</li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+        <div class="box">
+          <h4>臨床追蹤時程要點</h4>
+          <ul>
+            <li><strong>PDGFRA / PDGFRB</strong>：
+              <ul>
+                <li>治療開始後監測 CBC 與嗜酸性球（1 個月評估 CHR）。</li>
+                <li><strong>第 3 個月</strong>：PB 或 BM FISH（<code>PDGFRB</code> 可加標準核型）＋ RT-PCR（若有）＋ 標的器官／EMD 影像。</li>
+                <li>達成持久完全反應後：每 <strong>3–6 個月</strong>定期監測血液學、FISH 與 RT-PCR。</li>
+              </ul>
+            </li>
+            <li><strong>FGFR1 / JAK2 / ABL1 / FLT3</strong>：
+              <ul>
+                <li>治療後評估 PB/BM（核型／FISH 與 RT-PCR）以及 EMD 影像，確認減瘤深度並盡速安排 allo-HCT。</li>
+                <li>移植後應定期監測 MRD；高復發風險者可考慮維持療法（如 TKI 或 HMA）。</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. WHO 5th CROSS-LINKS & ABBREVIATIONS -->
+    <section class="card" id="who-appendix">
+      <div class="sec-header">
+        <h2>🌳 WHO 第 5 版分類直連對照與常用縮寫表</h2>
+        <div class="sec-tags">
+          <span class="code-tag">WHO-HAEM5</span>
+          <span class="code-tag">ABBR-1</span>
+        </div>
+      </div>
+
+      <h3>一、相關疾病直連 WHO 5th 分類網頁 (WHO-HAEM5)</h3>
+      <div class="who-grid">
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-mlneo" target="_blank" rel="noopener">
+          <div class="wc-title">🧬 MLN-TK 主分類 (Ch.2) ↗</div>
+          <div class="wc-sub">Myeloid/lymphoid neoplasms with eosinophilia and defining gene rearrangement（含 PDGFRA/B, FGFR1, JAK2, FLT3, ETV6::ABL1 與新穎融合）</div>
+        </a>
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-cel" target="_blank" rel="noopener">
+          <div class="wc-title">🔴 慢性嗜酸性球白血病 CEL (Ch.2) ↗</div>
+          <div class="wc-sub">WHO 5th 移除 NOS、縮短持續時間為 ≥4 週，須同時具株系性與異常骨髓型態且排除 MLN-TK</div>
+        </a>
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-sm" target="_blank" rel="noopener">
+          <div class="wc-title">🟠 全身性肥大細胞增多症 SM (Ch.2) ↗</div>
+          <div class="wc-sub">與 FIP1L1::PDGFRA 鑑別重點：SM 具密集肥大細胞團塊與 KIT D816V 突變</div>
+        </a>
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-cmml" target="_blank" rel="noopener">
+          <div class="wc-title">🟡 CMML / JMML (Ch.2) ↗</div>
+          <div class="wc-sub">PDGFRB 重排常以 CMML 樣或 JMML 樣表現，診斷前必排除 5q31~33 重排</div>
+        </a>
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-alal" target="_blank" rel="noopener">
+          <div class="wc-title">🟣 混合／不明系急性白血病 ALAL/MPAL (Ch.2) ↗</div>
+          <div class="wc-sub">FGFR1、PDGFRB、JAK2 等重排之芽球期常以雙系／混合表型表現</div>
+        </a>
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch4-ball-gen" target="_blank" rel="noopener">
+          <div class="wc-title">🔵 B-ALL 與 Ph-like B-ALL (Ch.4) ↗</div>
+          <div class="wc-sub">鑑別 EBF1/ATF7IP::PDGFRB、STRN3/PAX5::JAK2 等屬 Ph-like B-ALL 而非 MLN-TK</div>
+        </a>
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch5-tall" target="_blank" rel="noopener">
+          <div class="wc-title">🌹 T-ALL / T-LBL (Ch.5) ↗</div>
+          <div class="wc-sub">FGFR1 (t(8;13))、FLT3、ETV6::ABL1 常見 T 淋巴芽球淋巴瘤／白血病表現</div>
+        </a>
+        <a class="who-card" href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-aml" target="_blank" rel="noopener">
+          <div class="wc-title">⚡ 急性骨髓性白血病 AML (Ch.2) ↗</div>
+          <div class="wc-sub">MLN-TK 骨髓系芽球期與 de novo AML 伴嗜酸性球增多之鑑別</div>
+        </a>
+      </div>
+
+      <h3>二、常用縮寫速查表 (ABBR-1)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>縮寫</th>
+              <th>英文全稱</th>
+              <th>中文說明</th>
+              <th>縮寫</th>
+              <th>英文全稱</th>
+              <th>中文說明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>aCGH</code></td>
+              <td>array comparative genomic hybridization</td>
+              <td>陣列比較基因組雜交</td>
+              <td><code>HE / HES</code></td>
+              <td>hypereosinophilia / hypereosinophilic syndrome</td>
+              <td>嗜酸性球過多症／症候群</td>
+            </tr>
+            <tr>
+              <td><code>ASO-qPCR</code></td>
+              <td>allele-specific oligonucleotide qPCR</td>
+              <td>對偶基因特異性定量 PCR (測 KIT D816V)</td>
+              <td><code>IHC</code></td>
+              <td>immunohistochemistry</td>
+              <td>免疫組織化學染色</td>
+            </tr>
+            <tr>
+              <td><code>CCyR</code></td>
+              <td>complete cytogenetic response</td>
+              <td>完全細胞遺傳反應</td>
+              <td><code>L-HES</code></td>
+              <td>lymphocyte-variant HES</td>
+              <td>淋巴球變異型嗜酸性球過多症候群</td>
+            </tr>
+            <tr>
+              <td><code>CEL, NOS</code></td>
+              <td>chronic eosinophilic leukemia, NOS</td>
+              <td>慢性嗜酸性球白血病（WHO 5th 稱 CEL）</td>
+              <td><code>MLNE / MLN-TK</code></td>
+              <td>myeloid/lymphoid neoplasm with eosinophilia &amp; TK fusions</td>
+              <td>嗜酸性球增多合併 TK 融合之骨髓／淋巴腫瘤</td>
+            </tr>
+            <tr>
+              <td><code>CGAT / CMA</code></td>
+              <td>chromosome genomic array testing / CMA</td>
+              <td>染色體基因組微陣列檢測</td>
+              <td><code>MRD</code></td>
+              <td>minimal residual disease</td>
+              <td>微量殘存疾病</td>
+            </tr>
+            <tr>
+              <td><code>CHIP</code></td>
+              <td>clonal hematopoiesis of indeterminate potential</td>
+              <td>未定潛能株系性造血</td>
+              <td><code>NT-proBNP</code></td>
+              <td>N-terminal pro-B-type natriuretic peptide</td>
+              <td>N 端前腦利鈉肽（心衰竭指標）</td>
+            </tr>
+            <tr>
+              <td><code>CHR</code></td>
+              <td>complete hematologic response</td>
+              <td>完全血液學反應</td>
+              <td><code>SM / SM-AHN</code></td>
+              <td>systemic mastocytosis / with AHN</td>
+              <td>全身性肥大細胞增多症／合併血液腫瘤</td>
+            </tr>
+            <tr>
+              <td><code>EMD</code></td>
+              <td>extramedullary disease</td>
+              <td>髓外病灶（視同芽球期成分）</td>
+              <td><code>TKI</code></td>
+              <td>tyrosine kinase inhibitor</td>
+              <td>酪胺酸激酶抑制劑</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      整理來源：NCCN Clinical Practice Guidelines in Oncology — Myeloid/Lymphoid Neoplasms with Eosinophilia and Tyrosine Kinase Gene Fusions (Version 2.2026, August 5, 2026)。<br>
+      本頁面僅供血液腫瘤臨床學習與快速查閱參考，實際醫療決策請依據完整原始指引與病人個別狀況由專科醫師判斷。<br>
+      <a href="https://lichiahans.github.io/hematology-portal/" style="color:var(--primary);font-weight:600;text-decoration:none;">🏠 返回血液科臨床資源入口網</a>
+      &nbsp;·&nbsp;
+      <a href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-mlneo" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600;text-decoration:none;">🌳 前往 WHO 5th 分類網頁 (MLN-TK)</a>
+    </div>
+  </main>
+
+  <button id="topBtn" title="回到頂端">↑ 頂端</button>
+
+  <script>
+    // Theme toggle (Light / Dark)
+    const themeBtn = document.getElementById('themeBtn');
+    const htmlEl = document.documentElement;
+    function setTheme(theme) {
+      if (theme === 'dark') {
+        htmlEl.setAttribute('data-theme', 'dark');
+        themeBtn.textContent = '☀️ 淺色';
+      } else {
+        htmlEl.removeAttribute('data-theme');
+        themeBtn.textContent = '🌙 深色';
+      }
+      try { localStorage.setItem('mlntk-guide-theme', theme); } catch (_) {}
+    }
+    const savedTheme = (() => { try { return localStorage.getItem('mlntk-guide-theme'); } catch (_) { return null; } })();
+    if (savedTheme) setTheme(savedTheme);
+    else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) setTheme('dark');
+    themeBtn.addEventListener('click', () => setTheme(htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
+
+    // Mobile sidebar
+    const menuBtn = document.getElementById('menuBtn');
+    const sidebar = document.getElementById('sidebar');
+    menuBtn.addEventListener('click', () => sidebar.classList.toggle('open'));
+    document.querySelectorAll('.nav-link').forEach(a => a.addEventListener('click', () => sidebar.classList.remove('open')));
+
+    // Tabs + Quick Jump Chip integration
+    function activateTab(tabId) {
+      const tabBar = document.getElementById('txTabs');
+      if (!tabBar) return;
+      const btns = tabBar.querySelectorAll('.tab-btn');
+      btns.forEach(b => {
+        const isTarget = b.dataset.tab === tabId;
+        b.classList.toggle('active', isTarget);
+        const panel = document.getElementById(b.dataset.tab);
+        if (panel) panel.classList.toggle('active', isTarget);
+      });
+    }
+    document.querySelectorAll('.tabs').forEach(tabBar => {
+      tabBar.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+      });
+    });
+    document.querySelectorAll('[data-jump-tab]').forEach(el => {
+      el.addEventListener('click', () => activateTab(el.dataset.jumpTab));
+    });
+
+    // Interactive MLN-TK Diagnostic & Treatment Decision Helper
+    const ALGO_DATA = {
+      normal_pdgfra: {
+        cls: 'callout ok',
+        title: '🟢 首要懷疑 FIP1L1::PDGFRA（4q12 微小缺失，標準核型不可見）',
+        test: '立即做 <strong>PB 或 BM FISH (CHIC2 缺失)</strong>（禁用脫鈣骨髓！）並建議併用<strong>巢式 RT-PCR</strong> 以達最高靈敏度。',
+        cp: '<strong>Imatinib 100 mg QD</strong>；若有心臟侵犯（troponin↑ / ECHO 異常）務必<strong>併用類固醇 7–10 天</strong>並會診心臟科。',
+        bp: '<strong>Imatinib 100–400 mg QD</strong>（有心臟侵犯併用類固醇 7–10 天）；若化療後才確診可加入 AML/ALL 誘導化療或轉回 Imatinib 單藥。',
+        hct: '不需例行移植；僅於失去療效或出現抗藥突變（<code>T674I / D842V</code>）時評估 allo-HCT（D842V 優先考慮 Avapritinib 臨床試驗）。',
+        tab: 'tab-pdgfra'
+      },
+      normal_neg_pdgfra: {
+        cls: 'callout info',
+        title: '🔎 核型正常且 PDGFRA FISH 陰性 — 追查隱匿性融合與 NGS',
+        test: '加做 <strong><code>FIP1L1::PDGFRA</code> RT-qPCR</strong>（防 FISH 偽陰性）、<strong>PDGFRB/FGFR1/JAK2/FLT3/ABL1 FISH 或 RT-PCR</strong>，並考慮 <strong>RNA 融合套組 / NGS / CMA</strong> 偵測隱匿性重排（如 <code>ETV6::ABL1</code>、<code>TNIP1::PDGFRB</code> 或 <code>STAT5B N642H</code>）；建議與血液病理科討論。',
+        cp: '若仍高度符合 <code>PDGFRA/B</code> 臨床表型，可考慮經驗性嘗試 Imatinib；若排除所有融合但具株系性與異常骨髓型態，歸類為 <strong>CEL</strong>。',
+        bp: '依細胞譜系與分子結果制定化療 ± 標靶策略，並評估 allo-HCT。',
+        hct: '視最終分子診斷與風險決定。',
+        tab: 'tab-pdgfra'
+      },
+      abn_4q12: {
+        cls: 'callout ok',
+        title: '🟢 4q12 斷裂點 — 罕見非 FIP1L1 之 PDGFRA 重排',
+        test: '以 <strong>PDGFRA break-apart FISH</strong> 確認（可偵測所有伴侶基因如 BCR, ETV6, KIF5B, CDK5RAP2, STRN, TNKS2, FOXP1）；若有特異性 RT-PCR 亦可輔助。',
+        cp: '<strong>Imatinib 100 mg QD</strong>（預後與 <code>FIP1L1::PDGFRA</code> 同樣極佳）；心臟侵犯併用類固醇 7–10 天。',
+        bp: '<strong>Imatinib 100–400 mg QD</strong>（或於化療後確診者併用誘導化療）。',
+        hct: '僅於失去療效或抗藥突變時評估 allo-HCT。',
+        tab: 'tab-pdgfra'
+      },
+      abn_5q31: {
+        cls: 'callout ok',
+        title: '🟢 5q31~33 / t(5;12) — 高度懷疑 PDGFRB 重排（必做 FISH 確認！）',
+        test: '⚠️ <strong>必做 PDGFRB break-apart FISH 確認</strong>（排除非 TK 基因如 <code>IL-3 / ACSL6</code>，該類對 Imatinib 無效！）；若 FISH 陰性仍高度懷疑，以 NGS/RNA-seq 排除隱匿性重排。',
+        cp: '<strong>Imatinib 100–400 mg QD（一般採 400 mg QD 誘導）</strong>，達 CHR + CCyR 後可減至 100 mg QD；心臟侵犯併用類固醇 7–10 天。',
+        bp: '<strong>Imatinib 100–400 mg QD（一般 400 mg QD 誘導）</strong>，若化療後才確診可加入 AML/ALL 誘導化療或轉回單藥。',
+        hct: '僅於失去療效或抗藥突變時評估 allo-HCT。',
+        tab: 'tab-pdgfrb'
+      },
+      abn_8p11: {
+        cls: 'callout danger',
+        title: '🔴 8p11~12 / t(8;13) — FGFR1 重排（高度侵襲性！）',
+        test: '以 <strong>FGFR1 break-apart FISH</strong> 確認（~50% 為 <code>ZMYM2::FGFR1</code>，高比例合併 T-ALL/T-LBL 與 <code>RUNX1</code> 突變 83%）。',
+        cp: '<strong>Preferred：臨床試驗 或 Pemigatinib</strong>（其他建議：Midostaurin、Ponatinib）。',
+        bp: '<strong>Preferred：臨床試驗 或 Pemigatinib</strong>；其他建議：Pemigatinib 或 Midostaurin/Ponatinib ± 依譜系選擇 AML/ALL 誘導化療。',
+        hct: '🚨 <strong>強烈建議早期轉介 allo-HCT（唯一潛在治癒選項）！</strong>',
+        tab: 'tab-fgfr1'
+      },
+      abn_9p24: {
+        cls: 'callout warn',
+        title: '🟠 9p24 / t(8;9) — JAK2 重排（侵襲性；留意 Ph-like ALL 鑑別）',
+        test: '以 <strong>JAK2 break-apart FISH</strong> 確認（最常見 <code>PCM1::JAK2</code>，另見 <code>ETV6/BCR::JAK2</code>）。若以 ALL 表現須證實骨髓系亦受累，排除 <code>PAX5/STRN3::JAK2</code> Ph-like B-ALL。',
+        cp: '<strong>Preferred：臨床試驗</strong>；其他建議：<strong>Ruxolitinib</strong>，或不耐受／無法取得時考慮 <strong>Fedratinib、Momelotinib、Pacritinib</strong>。',
+        bp: '<strong>Preferred：臨床試驗</strong>；其他建議：Ruxolitinib（或其他 JAKi）± 依譜系選擇 AML/ALL 誘導化療。',
+        hct: '🚨 <strong>強烈建議早期轉介 allo-HCT（唯一潛在治癒選項）！</strong>',
+        tab: 'tab-jak2'
+      },
+      abn_13q12: {
+        cls: 'callout purple',
+        title: '🟣 13q12 / t(12;13) — FLT3 重排（侵襲性）',
+        test: '以 <strong>FLT3 break-apart FISH</strong>（及伴侶探針如 ETV6）或 <strong>巢式 RT-PCR</strong> 確認（RT-PCR 可能優於 NGS）。',
+        cp: '<strong>Preferred：臨床試驗</strong>；其他建議：<strong>Gilteritinib、Midostaurin、Quizartinib、Sorafenib、Sunitinib</strong>。',
+        bp: '<strong>Preferred：臨床試驗</strong>；其他建議：抗 FLT3 TKI ± 依譜系選擇 AML/ALL 誘導化療。',
+        hct: '🚨 <strong>強烈建議早期轉介 allo-HCT（唯一潛在治癒選項）！</strong>',
+        tab: 'tab-abl1flt3'
+      },
+      abn_9q34: {
+        cls: 'callout purple',
+        title: '🟣 9q34 / t(9;12) — ABL1 重排（ETV6::ABL1 易漏失，留意 Ph-like ALL 鑑別）',
+        test: '以 <strong>ETV6 + ABL1 雙探針 FISH</strong>、<strong>RT-PCR 或 RNA-seq / NGS 融合套組</strong>確認（常規核型與單一 FISH 易漏失隱匿插入）。',
+        cp: '<strong>Preferred：臨床試驗、Dasatinib、Nilotinib</strong>（優於 Imatinib）；其他建議：Asciminib、Bosutinib、Imatinib、Ponatinib。',
+        bp: '<strong>Preferred：臨床試驗</strong>；其他建議：抗 ABL1 TKI ± 依譜系選擇 AML/ALL 誘導化療。',
+        hct: '🚨 <strong>強烈建議早期轉介 allo-HCT（唯一潛在治癒選項）！</strong>',
+        tab: 'tab-abl1flt3'
+      }
+    };
+
+    function updateAlgoHelper() {
+      const sc = document.getElementById('algoScenario').value;
+      const ph = document.getElementById('algoPhase').value;
+      const d = ALGO_DATA[sc];
+      const out = document.getElementById('algoOutput');
+      const phaseLabel = {
+        cp: '慢性期治療建議',
+        bp_myeloid: '骨髓系芽球期 (AML / 骨髓肉瘤) 治療建議',
+        bp_lymphoid: '淋巴系芽球期 (B/T-ALL / LBL) 治療建議',
+        bp_mixed: '混合表型芽球期 (MPAL) 治療建議'
+      }[ph];
+      const txText = ph === 'cp' ? d.cp : d.bp;
+      out.className = d.cls;
+      out.innerHTML = `<strong>${d.title}</strong><br>
+        • <strong>建議檢測：</strong>${d.test}<br>
+        • <strong>${phaseLabel}：</strong>${txText}<br>
+        • <strong>移植策略：</strong>${d.hct}<br>
+        • 👉 <a href="#treatment" onclick="activateTab('${d.tab}')">跳轉至完整治療分頁</a> &nbsp;·&nbsp; <a href="https://lichiahans.github.io/who5-hematolymphoid-guide/#ch2-mlneo" target="_blank" rel="noopener">WHO 5th MLN-TK 診斷標準 ↗</a>`;
+    }
+    document.getElementById('algoScenario').addEventListener('change', updateAlgoHelper);
+    document.getElementById('algoPhase').addEventListener('change', updateAlgoHelper);
+    updateAlgoHelper();
+
+    // Active Nav Highlight & Back to Top
+    const sections = document.querySelectorAll('section.card');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const topBtn = document.getElementById('topBtn');
+    window.addEventListener('scroll', () => {
+      topBtn.style.display = window.scrollY > 400 ? 'block' : 'none';
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 110) current = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+    });
+    topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Instant Full-Text Search & Highlight
+    const searchInput = document.getElementById('searchInput');
+    const searchClear = document.getElementById('searchClear');
+    const searchCount = document.getElementById('searchCount');
+    const contentRoot = document.getElementById('contentRoot');
+
+    function clearHighlights() {
+      contentRoot.querySelectorAll('mark.hl').forEach(m => {
+        const parent = m.parentNode;
+        parent.replaceChild(document.createTextNode(m.textContent), m);
+        parent.normalize();
+      });
+    }
+
+    function performSearch() {
+      const q = searchInput.value.trim();
+      clearHighlights();
+      searchClear.style.display = q ? 'block' : 'none';
+      if (!q) {
+        sections.forEach(s => s.style.display = '');
+        searchCount.textContent = '';
+        return;
+      }
+      const regex = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+      let totalMatches = 0;
+      let firstMark = null;
+
+      sections.forEach(sec => {
+        sec.querySelectorAll('.tab-panel').forEach(p => p.classList.add('active'));
+        let secMatches = 0;
+        const walker = document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, {
+          acceptNode: node => {
+            if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+            const tag = node.parentNode.tagName;
+            if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'OPTION') return NodeFilter.FILTER_REJECT;
+            return regex.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+          }
+        });
+        const nodes = [];
+        let n;
+        while ((n = walker.nextNode())) nodes.push(n);
+        nodes.forEach(textNode => {
+          const frag = document.createDocumentFragment();
+          let lastIdx = 0;
+          const str = textNode.nodeValue;
+          regex.lastIndex = 0;
+          let m;
+          while ((m = regex.exec(str)) !== null) {
+            if (m.index > lastIdx) frag.appendChild(document.createTextNode(str.slice(lastIdx, m.index)));
+            const mark = document.createElement('mark');
+            mark.className = 'hl';
+            mark.textContent = m[0];
+            frag.appendChild(mark);
+            if (!firstMark) firstMark = mark;
+            secMatches++;
+            totalMatches++;
+            lastIdx = m.index + m[0].length;
+          }
+          if (lastIdx < str.length) frag.appendChild(document.createTextNode(str.slice(lastIdx)));
+          textNode.parentNode.replaceChild(frag, textNode);
+        });
+        sec.style.display = secMatches > 0 ? '' : 'none';
+      });
+
+      searchCount.textContent = totalMatches > 0 ? `${totalMatches} 筆符合` : '無符合結果';
+      if (firstMark) firstMark.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    let debounce;
+    searchInput.addEventListener('input', () => {
+      clearTimeout(debounce);
+      debounce = setTimeout(performSearch, 200);
+    });
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      performSearch();
+      searchInput.focus();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === '/' && document.activeElement !== searchInput) {
+        e.preventDefault();
+        searchInput.focus();
+      }
+    });
+  </script>
+</body>
+</html>
